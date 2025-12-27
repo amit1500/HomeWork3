@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Mountains of Christmas', cursive;
+    background-image: url('./image/background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #000;
+    text-align: center;
+}
+
+.mountains-of-christmas-regular {
+    font-family: "Mountains of Christmas", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.mountains-of-christmas-bold {
+    font-family: "Mountains of Christmas", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+h1 {
+    color: rgb(229, 134, 199);
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-shadow:
+        -1px -1px 0 #000,
+        1px -1px 0 #000,
+        -1px 1px 0 #000,
+        1px 1px 0 #000,
+        0 0 10px black;
+}
+
+p {
+    color: rgb(229, 89, 187);
+    margin-bottom: 30px;
+    font-weight: bold;
+    text-shadow:
+        -1px -1px 0 #000,
+        1px -1px 0 #000,
+        -1px 1px 0 #000,
+        1px 1px 0 #000,
+        0 0 10px black;
+}
+
+.jungle {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: 660px;
+    margin: 0 auto;
+}
+
+.jungle img {
+    width: 200px;
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.jungle img:hover {
+    transform: scale(1.1);
+}
+
+#start-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease;
+}
+
+.overlay-content {
+    text-align: center;
+    color: white;
+    font-family: 'Mountains of Christmas', cursive;
+}
+
+#start-btn {
+    background-color: rgb(229, 89, 187);
+    border: none;
+    padding: 15px 30px;
+    font-size: 24px;
+    color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    font-family: 'Mountains of Christmas', cursive;
+    transition: transform 0.2s, background-color 0.2s;
+    margin-top: 20px;
+}
+
+#start-btn:hover {
+    transform: scale(1.1);
+    background-color: rgb(200, 60, 160);
+}
